@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+<title>Hypercapture</title>
+<language>en</language>
+<item>
+<title>1.0.0</title>
+<pubDate>Fri, 01 Jan 2027 17:42:56 +0000</pubDate>
+<sparkle:version>1466</sparkle:version>
+<sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>The first release.</p>
+<ul>
+<li>Turn a recording, a transcript or a YouTube link into an edited Markdown document.</li>
+<li>Transcribe on your Mac with Apple Speech or Parakeet, or online with AssemblyAI.</li>
+<li>Have the text rewritten using your ChatGPT sign-in, or your own OpenAI or Anthropic key.</li>
+<li>Review the result, keep your documents in a library, and run actions on them, including your own scripts.</li>
+<li>Check for a newer version when the app opens or from the menu; an update is installed only when you say so.</li>
+</ul>]]></description>
+<enclosure url="https://github.com/axonian/hypercapture-releases/releases/download/v1.0.0/Hypercapture-1.0.0.dmg" sparkle:edSignature="FrJFRQ5o0m+llpLcnBypUiShClfxjukw+IoGGq3KdUpLkHNplLoGLIUPv7x33W6DPy8nT56qHEP3f44UD0QsDQ==" length="9767578" type="application/octet-stream"></enclosure>
+</item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: B84x6fvHECWAgLlBGy7ARy9DEH6QYsap0klhwadm32YycQ0QXHvpFePyIjN37uz0PqZSmv9fY+wkDz/ISslDAA==
+length: 1589
+-->
